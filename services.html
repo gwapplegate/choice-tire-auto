@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Auto Repair Services | Choice Tire &amp; Automotive, Kernersville NC</title>
+<meta name="description" content="Brakes, alignments, oil changes, diagnostics and full auto repair in Kernersville, NC. Call or text (336) 992-9002 to schedule." />
+<link rel="icon" href="images/logo.png" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: { 950:'#08080a',900:'#0e0e11',850:'#131316',800:'#19191d',700:'#232328',600:'#313138',border:'#2a2a30' },
+          orange: { 600:'#d94f0a',500:'#f2600c',400:'#ff7f33',100:'#ffe4d1' },
+          steel: { 300:'#c7c7cc',400:'#9d9da5',500:'#75757e' },
+        },
+        fontFamily: {
+          heading: ['Oswald','sans-serif'],
+          sans: ['Inter','system-ui','sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="antialiased bg-ink-950 text-white">
+
+<!-- ============ NAV ============ -->
+<header id="site-nav" class="sticky top-0 z-50">
+  <nav class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="index.html" class="flex items-center shrink-0">
+      <img src="images/logo.png" alt="Choice Tire & Automotive logo" class="h-14 sm:h-16 w-auto" />
+    </a>
+    <div class="hidden lg:flex items-center gap-8 font-heading uppercase text-sm tracking-wide text-steel-300">
+      <a href="index.html" class="hover:text-orange-400 transition-colors">Home</a>
+      <a href="services.html" class="text-orange-500 hover:text-orange-400 transition-colors">Services</a>
+      <a href="tires-wheels.html" class="hover:text-orange-400 transition-colors">Tires &amp; Wheels</a>
+      <a href="about.html" class="hover:text-orange-400 transition-colors">About</a>
+      <a href="contact.html" class="hover:text-orange-400 transition-colors">Contact</a>
+    </div>
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="tel:+13369929002" class="btn btn-outline">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h.75a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106a2.25 2.25 0 00-2.294.617l-.497.497a.75.75 0 01-.966.083 12.735 12.735 0 01-6.13-6.13.75.75 0 01.084-.966l.497-.497a2.25 2.25 0 00.617-2.294L6.213 3.102a1.125 1.125 0 00-1.091-.852H3.75A1.5 1.5 0 002.25 3.75v3z"/></svg>
+        (336) 992-9002
+      </a>
+      <a href="contact.html" class="btn btn-primary">Schedule Service</a>
+    </div>
+    <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" class="lg:hidden p-2 -mr-2 text-white">
+      <svg id="icon-menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-7 h-7"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/></svg>
+      <svg id="icon-menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-7 h-7 hidden"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </nav>
+  <div id="mobile-menu" class="lg:hidden bg-ink-900 border-t border-ink-border">
+    <div class="px-6 py-5 flex flex-col gap-4 font-heading uppercase text-sm tracking-wide text-steel-300">
+      <a href="index.html">Home</a>
+      <a href="services.html" class="text-orange-500">Services</a>
+      <a href="tires-wheels.html">Tires &amp; Wheels</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="flex flex-col gap-3 pt-2">
+        <a href="tel:+13369929002" class="btn btn-dark w-full">Call (336) 992-9002</a>
+        <a href="sms:+13369929002" class="btn btn-primary w-full">Text Us</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="bg-ink-900 pt-20 pb-16 border-b border-ink-border">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <p class="reveal eyebrow mb-3">Services</p>
+    <h1 class="reveal text-4xl sm:text-5xl font-semibold text-balance max-w-2xl">Auto Repair &amp; Maintenance Done Right</h1>
+    <p class="reveal text-steel-300 max-w-xl mt-5 leading-relaxed">From brakes and alignments to full diagnostics, our trained techs handle it all — call or text to schedule.</p>
+  </div>
+</section>
+
+<!-- ============ FEATURED: BRAKES + ALIGNMENTS ============ -->
+<section class="bg-ink-950 py-20 sm:py-24">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <p class="reveal eyebrow mb-3">Most Requested</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-semibold mb-10 text-balance">Brakes, Alignments, Tire Repair &amp; Inspections</h2>
+    <div class="grid md:grid-cols-2 gap-6" data-stagger>
+      <div id="brakes" class="reveal bg-gradient-to-br from-ink-850 to-ink-900 border border-orange-500/30 rounded-2xl p-8 sm:p-10 scroll-mt-28">
+        <div class="w-14 h-14 rounded-xl bg-orange-500/10 flex items-center justify-center mb-6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="w-7 h-7 text-orange-500"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path stroke-linecap="round" d="M12 3v6.5M19.5 12H15M12 21v-6.5M4.5 12H9"/></svg>
+        </div>
+        <h3 class="font-heading text-2xl mb-3">Brake Repair</h3>
+        <p class="text-steel-300 leading-relaxed mb-6">Squealing, grinding, or a soft pedal? Get your brakes inspected before it becomes a bigger problem.</p>
+        <ul class="space-y-2 text-sm text-steel-300 mb-8">
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Brake inspection</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Pad &amp; rotor replacement</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Front &amp; rear disc/drum brake repair</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Parking brake adjustment</li>
+        </ul>
+        <a href="tel:+13369929002" class="btn btn-primary">Schedule a Brake Check</a>
+      </div>
+
+      <div id="alignments" class="reveal bg-gradient-to-br from-ink-850 to-ink-900 border border-orange-500/30 rounded-2xl p-8 sm:p-10 scroll-mt-28">
+        <div class="w-14 h-14 rounded-xl bg-orange-500/10 flex items-center justify-center mb-6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="w-7 h-7 text-orange-500"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg>
+        </div>
+        <h3 class="font-heading text-2xl mb-3">Wheel Alignment</h3>
+        <p class="text-steel-300 leading-relaxed mb-6">Pulling to one side or uneven tire wear? Run it on our Hunter rack — cars, trucks and duallys.</p>
+        <ul class="space-y-2 text-sm text-steel-300 mb-8">
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Standard 4-wheel alignment</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Dually alignment</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Printed before/after readout</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Steering &amp; suspension check included</li>
+        </ul>
+        <a href="tel:+13369929002" class="btn btn-primary">Schedule an Alignment</a>
+      </div>
+
+      <div id="tire-repair" class="reveal bg-gradient-to-br from-ink-850 to-ink-900 border border-orange-500/30 rounded-2xl p-8 sm:p-10 scroll-mt-28">
+        <div class="w-14 h-14 rounded-xl bg-orange-500/10 flex items-center justify-center mb-6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="w-7 h-7 text-orange-500"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.25"/><path stroke-linecap="round" d="M12 3v3.25M12 17.75V21M21 12h-3.25M6.25 12H3"/></svg>
+        </div>
+        <h3 class="font-heading text-2xl mb-3">Tire Services</h3>
+        <p class="text-steel-300 leading-relaxed mb-6">Picked up a nail on the way in? Most flats are fixed same-day — we'll tell you straight if it's repairable or if it's time to replace.</p>
+        <ul class="space-y-2 text-sm text-steel-300 mb-8">
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Tire repair (plug &amp; patch)</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Computerized wheel balancing</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Tire rotation</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Tire purchase &amp; installation</li>
+        </ul>
+        <a href="tel:+13369929002" class="btn btn-primary">Get a Tire Fixed</a>
+      </div>
+
+      <div id="inspections" class="reveal bg-gradient-to-br from-ink-850 to-ink-900 border border-orange-500/30 rounded-2xl p-8 sm:p-10 scroll-mt-28">
+        <div class="w-14 h-14 rounded-xl bg-orange-500/10 flex items-center justify-center mb-6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="w-7 h-7 text-orange-500"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.75h-.152c-3.196 0-6.1-1.248-8.25-3.286z"/></svg>
+        </div>
+        <h3 class="font-heading text-2xl mb-3">NC State Inspections</h3>
+        <p class="text-steel-300 leading-relaxed mb-6">Safety, emissions and insurance inspections — done while you wait.</p>
+        <ul class="space-y-2 text-sm text-steel-300 mb-8">
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Safety inspection</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Emissions inspection</li>
+          <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Insurance inspection</li>
+        </ul>
+        <a href="tel:+13369929002" class="btn btn-primary">Schedule an Inspection</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PHOTO BAND ============ -->
+<section class="relative h-[40vh] min-h-[320px] overflow-hidden">
+  <div class="photo-slot absolute inset-0">
+    <img src="images/team/worker-oil-change.png" alt="Choice Tire & Automotive technician performing an under-vehicle service" onerror="this.style.display='none'" />
+    <div class="photo-slot-placeholder"></div>
+  </div>
+  <div class="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/40 to-transparent"></div>
+  <div class="absolute bottom-0 left-0 right-0 max-w-7xl mx-auto px-6 lg:px-10 pb-8">
+    <p class="font-heading uppercase tracking-wide text-sm text-orange-400">We'll tell you straight</p>
+    <p class="text-steel-200 text-lg mt-1">No upsells, no scare tactics — just what your vehicle actually needs.</p>
+  </div>
+</section>
+
+<!-- ============ FULL SERVICES ACCORDION ============ -->
+<section class="bg-ink-900 py-20 sm:py-24 border-t border-ink-border">
+  <div class="max-w-4xl mx-auto px-6 lg:px-10">
+    <p class="reveal eyebrow mb-3">Full Auto Repair Menu</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-semibold mb-4 text-balance">Everything We Handle in the Bay</h2>
+    <p class="reveal text-steel-400 mb-12">Tap a category to see what's included.</p>
+
+    <div class="space-y-3" data-stagger>
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">Axle &amp; CV Joint Repair</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">Clicking or clunking when turning? That's usually a CV joint.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">CV Axle Inspection</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">CV Axle Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">CV Boot Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">CV Joint Replacement</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">Belts &amp; Hoses</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">Squealing on startup or a coolant leak? A belt or hose is close to failing.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Heater Hose Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Radiator Hose Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Serpentine Belt Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Timing Belt Replacement</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">Climate Control Systems</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">A/C blowing warm or heat not keeping up? We fix both sides of the system.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">A/C Diagnostic</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">A/C Service</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Heating System Diagnostic</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Heating System Service</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">Cooling System Repair</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">Keeps your engine from overheating — flushes, pressure tests and radiator replacement.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Cooling System Flush &amp; Fill</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Cooling System Pressure Test</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Radiator Replacement</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="diagnostics" class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden scroll-mt-28">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">Engine Diagnostics &amp; Performance</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">Check engine light on? We pull the codes and tell you straight.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Engine Diagnostics</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Engine Tune-Up</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">Four Wheel Drive System</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">Grinding when switching gears? Your transfer case or hubs need a look.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">4WD Inspection</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Hub Service</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Transfer Case Repair</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Transfer Case Service</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">Lube, Oil &amp; Filter Change</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">The most important maintenance you can do, in about 30 minutes.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Lube and Oil Change</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">Preventive Maintenance</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">Scheduled service by mileage catches small problems early.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Air Filter Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Fuel Injection Service</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Wiper Blade Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Spring &amp; Winterization Checkup</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Mileage Services (7,500&ndash;180,000 mi)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">Starting, Charging &amp; Batteries</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">Slow-cranking engine or dim headlights? Battery, starter or alternator.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Alternator Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Battery Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Starter Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Starting &amp; Charging System Check</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">Steering &amp; Suspension</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">Rough ride or clunking over bumps? Worn suspension components.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Ball Joint Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Tie Rod Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Shocks Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Struts Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Sway Bar Link Replacement</span>
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">Suspension Inspection</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl overflow-hidden">
+        <button class="accordion-trigger w-full flex items-center justify-between gap-4 p-5 text-left" data-accordion-trigger aria-expanded="false">
+          <span class="font-heading text-base">TPMS</span>
+          <svg class="accordion-caret w-5 h-5 shrink-0 text-orange-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+        </button>
+        <div class="accordion-panel px-5">
+          <p class="text-steel-400 text-sm leading-relaxed pb-3">That tire pressure light means a tire's already running low.</p>
+          <div class="flex flex-wrap gap-2 pb-5">
+            <span class="text-xs text-steel-300 bg-ink-900 border border-ink-border rounded px-2.5 py-1">TPMS Repair</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PHOTO BAND: ALIGNMENT ============ -->
+<section class="relative h-[40vh] min-h-[320px] overflow-hidden">
+  <div class="photo-slot absolute inset-0">
+    <img src="images/team/worker-alignment.png" alt="Choice Tire & Automotive technician reading alignment specs on the Hunter alignment rack" onerror="this.style.display='none'" />
+    <div class="photo-slot-placeholder"></div>
+  </div>
+  <div class="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/40 to-transparent"></div>
+  <div class="absolute bottom-0 left-0 right-0 max-w-7xl mx-auto px-6 lg:px-10 pb-8">
+    <p class="font-heading uppercase tracking-wide text-sm text-orange-400">Precision, Not Guesswork</p>
+    <p class="text-steel-200 text-lg mt-1">Every alignment run on our Hunter rack, with a printed readout to prove it.</p>
+  </div>
+</section>
+
+<!-- ============ MAINTENANCE MENU ============ -->
+<section id="maintenance" class="bg-ink-950 py-20 sm:py-24 border-t border-ink-border scroll-mt-20">
+  <div class="max-w-5xl mx-auto px-6 lg:px-10">
+    <p class="reveal eyebrow mb-3">Maintenance Menu</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-semibold mb-4 text-balance">Routine Maintenance</h2>
+    <p class="reveal text-steel-400 mb-10 max-w-xl">Call or text for current pricing — rates vary by vehicle and quart count.</p>
+
+    <div class="reveal grid sm:grid-cols-2 gap-x-10 gap-y-1 bg-ink-850 border border-ink-border rounded-2xl p-8 sm:p-10">
+      <div class="flex items-center justify-between py-3 border-b border-ink-border"><span class="text-white">Conventional Oil Change</span></div>
+      <div class="flex items-center justify-between py-3 border-b border-ink-border"><span class="text-white">Synthetic Blend Oil Change</span></div>
+      <div class="flex items-center justify-between py-3 border-b border-ink-border"><span class="text-white">Full Synthetic Oil Change</span></div>
+      <div class="flex items-center justify-between py-3 border-b border-ink-border"><span class="text-white">Diesel Oil Change</span></div>
+      <div class="flex items-center justify-between py-3 border-b border-ink-border"><span class="text-white">Tire Rotation</span></div>
+      <div class="flex items-center justify-between py-3 border-b border-ink-border"><span class="text-white">Tire Balance &amp; Rotation</span></div>
+      <div class="flex items-center justify-between py-3 border-b border-ink-border"><span class="text-white">Standard Alignment</span></div>
+      <div class="flex items-center justify-between py-3 border-b border-ink-border"><span class="text-white">Dually Alignment</span></div>
+      <div class="flex items-center justify-between py-3 border-b border-ink-border sm:border-b-0"><span class="text-white">Flat Repair (Plug)</span></div>
+      <div class="flex items-center justify-between py-3"><span class="text-white">Flat Repair (Patch)</span></div>
+    </div>
+
+    <div class="reveal flex flex-col sm:flex-row gap-4 mt-10">
+      <a href="tel:+13369929002" class="btn btn-primary">Call or Text for Pricing</a>
+      <a href="contact.html" class="btn btn-outline">Ask a Question</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-ink-900 border-t border-ink-border pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div>
+        <img src="images/logo.png" alt="Choice Tire & Automotive logo" class="h-14 w-auto mb-4" />
+        <p class="text-steel-400 text-sm leading-relaxed">Kernersville's full-service tire, wheel and auto repair shop — on the road and off it.</p>
+        <a href="https://www.facebook.com/kernersvilletire/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-5 text-steel-400 hover:text-orange-400 transition-colors text-sm">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z"/></svg>
+          Facebook
+        </a>
+      </div>
+      <div>
+        <h4 class="font-heading uppercase text-sm tracking-wide text-white mb-4">Quick Links</h4>
+        <ul class="space-y-2.5 text-sm text-steel-400">
+          <li><a href="index.html" class="hover:text-orange-400 transition-colors">Home</a></li>
+          <li><a href="services.html" class="hover:text-orange-400 transition-colors">Services</a></li>
+          <li><a href="tires-wheels.html" class="hover:text-orange-400 transition-colors">Tires &amp; Wheels</a></li>
+          <li><a href="about.html" class="hover:text-orange-400 transition-colors">About</a></li>
+          <li><a href="contact.html" class="hover:text-orange-400 transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading uppercase text-sm tracking-wide text-white mb-4">Hours</h4>
+        <ul class="space-y-2.5 text-sm text-steel-400">
+          <li class="flex justify-between gap-4"><span>Mon &ndash; Fri</span><span>7:30 AM &ndash; 5:00 PM</span></li>
+          <li class="flex justify-between gap-4"><span>Saturday</span><span>Closed</span></li>
+          <li class="flex justify-between gap-4"><span>Sunday</span><span>Closed</span></li>
+        </ul>
+        <p class="text-steel-500 text-xs mt-4 leading-relaxed">After hours? Drop your keys in the box beside the glass door on the right side of the building.</p>
+      </div>
+      <div>
+        <h4 class="font-heading uppercase text-sm tracking-wide text-white mb-4">Contact</h4>
+        <ul class="space-y-2.5 text-sm text-steel-400">
+          <li><a href="tel:+13369929002" class="hover:text-orange-400 transition-colors">(336) 992-9002</a></li>
+          <li>1080 US NC-66</li>
+          <li>Kernersville, NC 27284</li>
+        </ul>
+      </div>
+    </div>
+    <div class="hairline mb-6"></div>
+    <p class="text-steel-500 text-xs text-center">&copy; <span data-year></span> Choice Tire &amp; Automotive. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

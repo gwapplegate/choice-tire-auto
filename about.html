@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About Us | Choice Tire &amp; Automotive, Kernersville NC</title>
+<meta name="description" content="Family-owned tire, wheel and auto repair shop in Kernersville, NC. Serving Kernersville, Winston-Salem, Greensboro and the surrounding Triad." />
+<link rel="icon" href="images/logo.png" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: { 950:'#08080a',900:'#0e0e11',850:'#131316',800:'#19191d',700:'#232328',600:'#313138',border:'#2a2a30' },
+          orange: { 600:'#d94f0a',500:'#f2600c',400:'#ff7f33',100:'#ffe4d1' },
+          steel: { 300:'#c7c7cc',400:'#9d9da5',500:'#75757e' },
+        },
+        fontFamily: {
+          heading: ['Oswald','sans-serif'],
+          sans: ['Inter','system-ui','sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="antialiased bg-ink-950 text-white">
+
+<!-- ============ NAV ============ -->
+<header id="site-nav" class="sticky top-0 z-50">
+  <nav class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="index.html" class="flex items-center shrink-0">
+      <img src="images/logo.png" alt="Choice Tire & Automotive logo" class="h-14 sm:h-16 w-auto" />
+    </a>
+    <div class="hidden lg:flex items-center gap-8 font-heading uppercase text-sm tracking-wide text-steel-300">
+      <a href="index.html" class="hover:text-orange-400 transition-colors">Home</a>
+      <a href="services.html" class="hover:text-orange-400 transition-colors">Services</a>
+      <a href="tires-wheels.html" class="hover:text-orange-400 transition-colors">Tires &amp; Wheels</a>
+      <a href="about.html" class="text-orange-500 hover:text-orange-400 transition-colors">About</a>
+      <a href="contact.html" class="hover:text-orange-400 transition-colors">Contact</a>
+    </div>
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="tel:+13369929002" class="btn btn-outline">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h.75a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106a2.25 2.25 0 00-2.294.617l-.497.497a.75.75 0 01-.966.083 12.735 12.735 0 01-6.13-6.13.75.75 0 01.084-.966l.497-.497a2.25 2.25 0 00.617-2.294L6.213 3.102a1.125 1.125 0 00-1.091-.852H3.75A1.5 1.5 0 002.25 3.75v3z"/></svg>
+        (336) 992-9002
+      </a>
+      <a href="contact.html" class="btn btn-primary">Schedule Service</a>
+    </div>
+    <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" class="lg:hidden p-2 -mr-2 text-white">
+      <svg id="icon-menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-7 h-7"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/></svg>
+      <svg id="icon-menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-7 h-7 hidden"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </nav>
+  <div id="mobile-menu" class="lg:hidden bg-ink-900 border-t border-ink-border">
+    <div class="px-6 py-5 flex flex-col gap-4 font-heading uppercase text-sm tracking-wide text-steel-300">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="tires-wheels.html">Tires &amp; Wheels</a>
+      <a href="about.html" class="text-orange-500">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="flex flex-col gap-3 pt-2">
+        <a href="tel:+13369929002" class="btn btn-dark w-full">Call (336) 992-9002</a>
+        <a href="sms:+13369929002" class="btn btn-primary w-full">Text Us</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="bg-ink-900 pt-20 pb-16 border-b border-ink-border">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <p class="reveal eyebrow mb-3">About Us</p>
+    <h1 class="reveal text-4xl sm:text-5xl font-semibold text-balance max-w-2xl">Family-Owned. Locally Run.</h1>
+    <p class="reveal text-steel-300 max-w-xl mt-5 leading-relaxed">Your all-in-one tire, wheel and auto repair shop in Kernersville, NC.</p>
+  </div>
+</section>
+
+<!-- ============ STORY ============ -->
+<section class="bg-ink-950 py-20 sm:py-28">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal-left">
+      <p class="eyebrow mb-3">Our Story</p>
+      <h2 class="text-3xl sm:text-4xl font-semibold mb-6 text-balance">We Treat Your Vehicle Like Our Own</h2>
+      <p class="text-steel-300 leading-relaxed mb-8">
+        Choice Tire &amp; Automotive is a family-owned, full-service tire and auto repair shop with a specialty in off-road builds. We get to know you and your vehicle so what we recommend actually fits — proudly serving Kernersville, Winston-Salem, Greensboro and the surrounding Triad.
+      </p>
+      <ul class="grid sm:grid-cols-2 gap-4 mb-9">
+        <li class="flex items-start gap-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+          <span class="text-sm text-steel-300">Family owned &amp; operated</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+          <span class="text-sm text-steel-300">Trained, experienced technicians</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+          <span class="text-sm text-steel-300">Pickup, delivery &amp; local shuttle</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+          <span class="text-sm text-steel-300">After-hours key drop</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+          <span class="text-sm text-steel-300">Financing available</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+          <span class="text-sm text-steel-300">Ready to roll pricing, no surprises</span>
+        </li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+    </div>
+    <div class="reveal-right">
+      <div class="photo-slot aspect-[4/5] rounded-2xl">
+        <img src="images/team/worker-tech.png" alt="Choice Tire & Automotive technician at work" onerror="this.style.display='none'" />
+        <div class="photo-slot-placeholder"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMMUNITY ============ -->
+<section class="bg-ink-900 py-20 sm:py-24 border-t border-ink-border">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal-left">
+      <div class="photo-slot aspect-[4/5] rounded-2xl max-w-md mx-auto lg:mx-0">
+        <img src="images/shop/heroes-center-award.png" alt="Heroes Center award presented to Choice Tire & Automotive" onerror="this.style.display='none'" />
+        <div class="photo-slot-placeholder"></div>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <p class="eyebrow mb-3">In The Community</p>
+      <h2 class="text-3xl sm:text-4xl font-semibold mb-6 text-balance">Proud to Support the Heroes Center</h2>
+      <p class="text-steel-300 leading-relaxed">The Heroes Center is a big deal around here, and we're honored to stand behind them — supporting and giving back to those who've served.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="bg-ink-950 border-t border-ink-border py-20 sm:py-24">
+  <div class="max-w-5xl mx-auto px-6 lg:px-10 text-center">
+    <p class="reveal eyebrow mb-4">Ready When You Are</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-semibold mb-6 text-balance">Come See Us</h2>
+    <div class="reveal flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="tel:+13369929002" class="btn btn-primary text-base px-8 py-4">Call or Text (336) 992-9002</a>
+      <a href="contact.html" class="btn btn-outline text-base px-8 py-4">Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-ink-900 border-t border-ink-border pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div>
+        <img src="images/logo.png" alt="Choice Tire & Automotive logo" class="h-14 w-auto mb-4" />
+        <p class="text-steel-400 text-sm leading-relaxed">Kernersville's full-service tire, wheel and auto repair shop — on the road and off it.</p>
+        <a href="https://www.facebook.com/kernersvilletire/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-5 text-steel-400 hover:text-orange-400 transition-colors text-sm">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z"/></svg>
+          Facebook
+        </a>
+      </div>
+      <div>
+        <h4 class="font-heading uppercase text-sm tracking-wide text-white mb-4">Quick Links</h4>
+        <ul class="space-y-2.5 text-sm text-steel-400">
+          <li><a href="index.html" class="hover:text-orange-400 transition-colors">Home</a></li>
+          <li><a href="services.html" class="hover:text-orange-400 transition-colors">Services</a></li>
+          <li><a href="tires-wheels.html" class="hover:text-orange-400 transition-colors">Tires &amp; Wheels</a></li>
+          <li><a href="about.html" class="hover:text-orange-400 transition-colors">About</a></li>
+          <li><a href="contact.html" class="hover:text-orange-400 transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading uppercase text-sm tracking-wide text-white mb-4">Hours</h4>
+        <ul class="space-y-2.5 text-sm text-steel-400">
+          <li class="flex justify-between gap-4"><span>Mon &ndash; Fri</span><span>7:30 AM &ndash; 5:00 PM</span></li>
+          <li class="flex justify-between gap-4"><span>Saturday</span><span>Closed</span></li>
+          <li class="flex justify-between gap-4"><span>Sunday</span><span>Closed</span></li>
+        </ul>
+        <p class="text-steel-500 text-xs mt-4 leading-relaxed">After hours? Drop your keys in the box beside the glass door on the right side of the building.</p>
+      </div>
+      <div>
+        <h4 class="font-heading uppercase text-sm tracking-wide text-white mb-4">Contact</h4>
+        <ul class="space-y-2.5 text-sm text-steel-400">
+          <li><a href="tel:+13369929002" class="hover:text-orange-400 transition-colors">(336) 992-9002</a></li>
+          <li>1080 US NC-66</li>
+          <li>Kernersville, NC 27284</li>
+        </ul>
+      </div>
+    </div>
+    <div class="hairline mb-6"></div>
+    <p class="text-steel-500 text-xs text-center">&copy; <span data-year></span> Choice Tire &amp; Automotive. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

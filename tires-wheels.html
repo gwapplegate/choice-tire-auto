@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tires, Wheels &amp; Lift Kits | Choice Tire &amp; Automotive, Kernersville NC</title>
+<meta name="description" content="Tires, wheels and lift kits at Choice Tire & Automotive in Kernersville, NC — Michelin, Fuel, Rough Country and more. Call or text (336) 992-9002." />
+<link rel="icon" href="images/logo.png" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: { 950:'#08080a',900:'#0e0e11',850:'#131316',800:'#19191d',700:'#232328',600:'#313138',border:'#2a2a30' },
+          orange: { 600:'#d94f0a',500:'#f2600c',400:'#ff7f33',100:'#ffe4d1' },
+          steel: { 300:'#c7c7cc',400:'#9d9da5',500:'#75757e' },
+        },
+        fontFamily: {
+          heading: ['Oswald','sans-serif'],
+          sans: ['Inter','system-ui','sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="antialiased bg-ink-950 text-white">
+
+<!-- ============ NAV ============ -->
+<header id="site-nav" class="sticky top-0 z-50">
+  <nav class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="index.html" class="flex items-center shrink-0">
+      <img src="images/logo.png" alt="Choice Tire & Automotive logo" class="h-14 sm:h-16 w-auto" />
+    </a>
+    <div class="hidden lg:flex items-center gap-8 font-heading uppercase text-sm tracking-wide text-steel-300">
+      <a href="index.html" class="hover:text-orange-400 transition-colors">Home</a>
+      <a href="services.html" class="hover:text-orange-400 transition-colors">Services</a>
+      <a href="tires-wheels.html" class="text-orange-500 hover:text-orange-400 transition-colors">Tires &amp; Wheels</a>
+      <a href="about.html" class="hover:text-orange-400 transition-colors">About</a>
+      <a href="contact.html" class="hover:text-orange-400 transition-colors">Contact</a>
+    </div>
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="tel:+13369929002" class="btn btn-outline">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h.75a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106a2.25 2.25 0 00-2.294.617l-.497.497a.75.75 0 01-.966.083 12.735 12.735 0 01-6.13-6.13.75.75 0 01.084-.966l.497-.497a2.25 2.25 0 00.617-2.294L6.213 3.102a1.125 1.125 0 00-1.091-.852H3.75A1.5 1.5 0 002.25 3.75v3z"/></svg>
+        (336) 992-9002
+      </a>
+      <a href="contact.html" class="btn btn-primary">Schedule Service</a>
+    </div>
+    <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" class="lg:hidden p-2 -mr-2 text-white">
+      <svg id="icon-menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-7 h-7"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/></svg>
+      <svg id="icon-menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-7 h-7 hidden"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </nav>
+  <div id="mobile-menu" class="lg:hidden bg-ink-900 border-t border-ink-border">
+    <div class="px-6 py-5 flex flex-col gap-4 font-heading uppercase text-sm tracking-wide text-steel-300">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="tires-wheels.html" class="text-orange-500">Tires &amp; Wheels</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="flex flex-col gap-3 pt-2">
+        <a href="tel:+13369929002" class="btn btn-dark w-full">Call (336) 992-9002</a>
+        <a href="sms:+13369929002" class="btn btn-primary w-full">Text Us</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="bg-ink-900 pt-20 pb-16 border-b border-ink-border">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <p class="reveal eyebrow mb-3">Tires, Wheels &amp; Lift Kits</p>
+    <h1 class="reveal text-4xl sm:text-5xl font-semibold text-balance max-w-2xl">Find the Right Tire, Wheel or Lift Kit</h1>
+    <p class="reveal text-steel-300 max-w-xl mt-5 leading-relaxed">Browse the brands we carry, pick up a few tire care tips, and call or text for exact fitment and pricing.</p>
+  </div>
+</section>
+
+<!-- ============ PHOTO BAND ============ -->
+<section class="relative h-[36vh] min-h-[280px] overflow-hidden">
+  <div class="photo-slot absolute inset-0">
+    <img src="images/shop/tire-in-shop.png" alt="Tires stacked inside the Choice Tire & Automotive showroom" onerror="this.style.display='none'" />
+    <div class="photo-slot-placeholder"></div>
+  </div>
+  <div class="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/30 to-transparent"></div>
+</section>
+
+<!-- ============ TIRE CARE TIPS ============ -->
+<section class="bg-ink-950 py-20 sm:py-24">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <p class="reveal eyebrow mb-3">Tire Care Tips</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-semibold mb-4 text-balance">Get More Miles Out of Every Set</h2>
+    <p class="reveal text-steel-400 max-w-xl mb-12">A few habits that catch problems early and keep your tires wearing evenly.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4" data-stagger>
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl p-6 border-l-4 border-l-orange-500">
+        <h3 class="font-heading text-base mb-2">Check Your Pressure Monthly</h3>
+        <p class="text-steel-400 text-sm leading-relaxed">Check cold tire pressure monthly and before long trips. The correct PSI is on a sticker inside your driver's door — not the number on the tire sidewall.</p>
+      </div>
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl p-6 border-l-4 border-l-orange-500">
+        <h3 class="font-heading text-base mb-2">Do the Penny Test</h3>
+        <p class="text-steel-400 text-sm leading-relaxed">Insert a penny into the tread, Lincoln's head down. If you can see all of his head, it's time for new tires.</p>
+      </div>
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl p-6 border-l-4 border-l-orange-500">
+        <h3 class="font-heading text-base mb-2">Rotate Every 5,000&ndash;7,500 Miles</h3>
+        <p class="text-steel-400 text-sm leading-relaxed">Regular rotation evens out wear so your set lasts longer and rides smoother.</p>
+      </div>
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl p-6 border-l-4 border-l-orange-500">
+        <h3 class="font-heading text-base mb-2">Watch for Uneven Wear</h3>
+        <p class="text-steel-400 text-sm leading-relaxed">Wear on one edge or cupping usually points to an alignment or suspension issue, not just the tire.</p>
+      </div>
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl p-6 border-l-4 border-l-orange-500">
+        <h3 class="font-heading text-base mb-2">Don't Ignore the TPMS Light</h3>
+        <p class="text-steel-400 text-sm leading-relaxed">If it's lit, at least one tire is already running below the recommended pressure.</p>
+      </div>
+      <div class="reveal bg-ink-850 border border-ink-border rounded-xl p-6 border-l-4 border-l-orange-500">
+        <h3 class="font-heading text-base mb-2">Think About the Season</h3>
+        <p class="text-steel-400 text-sm leading-relaxed">All-terrain or dedicated winter tires make a real difference if you're often off-pavement or driving in snow.</p>
+      </div>
+    </div>
+    <a href="tel:+13369929002" class="btn btn-primary mt-10">Call or Text for Fitment &amp; Pricing</a>
+  </div>
+</section>
+
+<!-- ============ TIRE BRANDS ============ -->
+<section class="bg-ink-900 py-16 sm:py-20 border-t border-ink-border">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-[1fr,320px] gap-10 items-center">
+    <div>
+      <h2 class="reveal font-heading text-orange-500 text-sm uppercase tracking-wide mb-5 flex items-center gap-2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="w-4 h-4"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.25"/></svg>
+        Tire Brands We Carry
+      </h2>
+      <div class="reveal flex flex-wrap gap-2.5" data-stagger>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Michelin</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Cooper</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Kenda</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Toyo</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Nitto</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Falken</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Yokohama</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Bridgestone</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Firestone</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Goodyear</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Hankook</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Kelly Tires</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Sailun</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Atlas</span>
+        <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">+ many more</span>
+      </div>
+    </div>
+    <div class="reveal-right photo-slot aspect-square rounded-xl hidden lg:block">
+      <img src="images/team/worker-tire-mount.png" alt="Technician mounting a tire on a Coats tire machine" onerror="this.style.display='none'" />
+      <div class="photo-slot-placeholder"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHEEL BRANDS ============ -->
+<section class="bg-ink-950 py-16 sm:py-20 border-t border-ink-border">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <h2 class="reveal font-heading text-orange-500 text-sm uppercase tracking-wide mb-5 flex items-center gap-2">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="w-4 h-4"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 3v18M3 12h18"/></svg>
+      Wheel Brands We Carry
+    </h2>
+    <div class="reveal flex flex-wrap gap-2.5" data-stagger>
+      <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Fuel</span>
+      <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Arena</span>
+      <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Method</span>
+      <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">American Racing</span>
+      <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">ION</span>
+      <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">KG1</span>
+      <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Hostile</span>
+      <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Artem</span>
+      <span class="brand-chip reveal border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">+ many more</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIFT KITS & OFF-ROAD ============ -->
+<section id="lift-kits" class="bg-ink-900 py-20 sm:py-24 border-t border-ink-border scroll-mt-20">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal-left">
+      <p class="eyebrow mb-3">Off-Road &amp; Truck Accessories</p>
+      <h2 class="text-3xl sm:text-4xl font-semibold mb-5 text-balance">Lift Kits Done Right</h2>
+      <p class="text-steel-300 leading-relaxed mb-8">Whether you're after a mild leveling kit or a full suspension build, we install and set up lift kits from the brands off-road builders trust — then dial in the alignment so it drives as good as it looks.</p>
+      <h3 class="font-heading text-orange-500 text-sm uppercase tracking-wide mb-4">Lift Kit Brands We Install</h3>
+      <div class="flex flex-wrap gap-2.5">
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">ReadyLift</span>
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Rough Country</span>
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Carli</span>
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Fox</span>
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">ICON</span>
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Bilstein</span>
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Wicked</span>
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">McGaughy's</span>
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Kryptonite</span>
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">Synergy</span>
+        <span class="brand-chip border border-ink-border rounded-md px-4 py-2 text-sm text-steel-300">+ many more</span>
+      </div>
+      <a href="tel:+13369929002" class="btn btn-primary mt-8">Talk to Us About a Build</a>
+    </div>
+    <div class="reveal-right grid grid-cols-2 gap-3">
+      <div class="photo-slot aspect-square rounded-2xl">
+        <img src="images/builds/ram-before-wheel.png" alt="Ram 2500 wheel before lift kit install, stock ride height" onerror="this.style.display='none'" />
+        <div class="photo-slot-placeholder"></div>
+        <span class="absolute top-3 left-3 z-[2] bg-ink-950/80 text-white text-[11px] font-heading uppercase tracking-wide px-2.5 py-1 rounded">Before</span>
+      </div>
+      <div class="photo-slot aspect-square rounded-2xl">
+        <img src="images/builds/ram-after-wheel.png" alt="Ram 2500 wheel after lift kit, wheel and tire install" onerror="this.style.display='none'" />
+        <div class="photo-slot-placeholder"></div>
+        <span class="absolute top-3 left-3 z-[2] bg-orange-500 text-ink-950 text-[11px] font-heading uppercase tracking-wide px-2.5 py-1 rounded">After</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECENT BUILDS ============ -->
+<section class="bg-ink-950 py-20 sm:py-24 border-t border-ink-border">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <p class="reveal eyebrow mb-3">Recent Builds</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-semibold mb-12 text-balance">Real Work, Real Results</h2>
+    <div class="grid md:grid-cols-2 gap-8" data-stagger>
+      <div class="reveal">
+        <div class="grid grid-cols-2 gap-2">
+          <div class="photo-slot aspect-square rounded-xl">
+            <img src="images/builds/truck-before.png" alt="Silverado before lift kit, on the alignment rack" class="object-[30%_60%]" onerror="this.style.display='none'" />
+            <div class="photo-slot-placeholder"></div>
+            <span class="absolute top-3 left-3 z-[2] bg-ink-950/80 text-white text-[11px] font-heading uppercase tracking-wide px-2.5 py-1 rounded">Before</span>
+          </div>
+          <div class="photo-slot aspect-square rounded-xl">
+            <img src="images/builds/truck-after.png" alt="Silverado after lift kit and wheel install, on the alignment rack" class="object-[30%_65%]" onerror="this.style.display='none'" />
+            <div class="photo-slot-placeholder"></div>
+            <span class="absolute top-3 left-3 z-[2] bg-orange-500 text-ink-950 text-[11px] font-heading uppercase tracking-wide px-2.5 py-1 rounded">After</span>
+          </div>
+        </div>
+        <p class="font-heading text-sm uppercase tracking-wide mt-3">Chevy Silverado</p>
+      </div>
+      <div class="reveal">
+        <div class="grid grid-cols-2 gap-2">
+          <div class="photo-slot aspect-[3/2] rounded-xl">
+            <img src="images/builds/jeep-before.png" alt="Jeep Wrangler before lift kit and wheel install" class="object-[50%_55%]" onerror="this.style.display='none'" />
+            <div class="photo-slot-placeholder"></div>
+            <span class="absolute top-3 left-3 z-[2] bg-ink-950/80 text-white text-[11px] font-heading uppercase tracking-wide px-2.5 py-1 rounded">Before</span>
+          </div>
+          <div class="photo-slot aspect-[3/2] rounded-xl">
+            <img src="images/builds/jeep-after.png" alt="Jeep Wrangler after lift kit, on Fuel wheels and off-road tires" class="object-[50%_55%]" onerror="this.style.display='none'" />
+            <div class="photo-slot-placeholder"></div>
+            <span class="absolute top-3 left-3 z-[2] bg-orange-500 text-ink-950 text-[11px] font-heading uppercase tracking-wide px-2.5 py-1 rounded">After</span>
+          </div>
+        </div>
+        <p class="font-heading text-sm uppercase tracking-wide mt-3">Jeep Wrangler</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="bg-ink-950 border-t border-ink-border py-20 sm:py-24">
+  <div class="max-w-5xl mx-auto px-6 lg:px-10 text-center">
+    <p class="reveal eyebrow mb-4">Not Sure What You Need?</p>
+    <h2 class="reveal text-3xl sm:text-4xl font-semibold mb-6 text-balance">Just Give Us a Call</h2>
+    <div class="reveal flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="tel:+13369929002" class="btn btn-primary text-base px-8 py-4">Call or Text (336) 992-9002</a>
+      <a href="contact.html" class="btn btn-outline text-base px-8 py-4">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-ink-900 border-t border-ink-border pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div>
+        <img src="images/logo.png" alt="Choice Tire & Automotive logo" class="h-14 w-auto mb-4" />
+        <p class="text-steel-400 text-sm leading-relaxed">Kernersville's full-service tire, wheel and auto repair shop — on the road and off it.</p>
+        <a href="https://www.facebook.com/kernersvilletire/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-5 text-steel-400 hover:text-orange-400 transition-colors text-sm">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z"/></svg>
+          Facebook
+        </a>
+      </div>
+      <div>
+        <h4 class="font-heading uppercase text-sm tracking-wide text-white mb-4">Quick Links</h4>
+        <ul class="space-y-2.5 text-sm text-steel-400">
+          <li><a href="index.html" class="hover:text-orange-400 transition-colors">Home</a></li>
+          <li><a href="services.html" class="hover:text-orange-400 transition-colors">Services</a></li>
+          <li><a href="tires-wheels.html" class="hover:text-orange-400 transition-colors">Tires &amp; Wheels</a></li>
+          <li><a href="about.html" class="hover:text-orange-400 transition-colors">About</a></li>
+          <li><a href="contact.html" class="hover:text-orange-400 transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-heading uppercase text-sm tracking-wide text-white mb-4">Hours</h4>
+        <ul class="space-y-2.5 text-sm text-steel-400">
+          <li class="flex justify-between gap-4"><span>Mon &ndash; Fri</span><span>7:30 AM &ndash; 5:00 PM</span></li>
+          <li class="flex justify-between gap-4"><span>Saturday</span><span>Closed</span></li>
+          <li class="flex justify-between gap-4"><span>Sunday</span><span>Closed</span></li>
+        </ul>
+        <p class="text-steel-500 text-xs mt-4 leading-relaxed">After hours? Drop your keys in the box beside the glass door on the right side of the building.</p>
+      </div>
+      <div>
+        <h4 class="font-heading uppercase text-sm tracking-wide text-white mb-4">Contact</h4>
+        <ul class="space-y-2.5 text-sm text-steel-400">
+          <li><a href="tel:+13369929002" class="hover:text-orange-400 transition-colors">(336) 992-9002</a></li>
+          <li>1080 US NC-66</li>
+          <li>Kernersville, NC 27284</li>
+        </ul>
+      </div>
+    </div>
+    <div class="hairline mb-6"></div>
+    <p class="text-steel-500 text-xs text-center">&copy; <span data-year></span> Choice Tire &amp; Automotive. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
