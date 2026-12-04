@@ -96,13 +96,13 @@
               <p class="text-steel-400 text-sm">(336) 992-9002</p>
             </div>
           </a>
-          <a href="mailto:kernersvilletire@gmail.com" class="flex items-start gap-4 group">
+          <a href="mailto:services@choicetire-auto.com" class="flex items-start gap-4 group">
             <div class="w-11 h-11 rounded-lg bg-orange-500/10 flex items-center justify-center shrink-0">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="w-5 h-5 text-orange-500"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
             </div>
             <div>
               <p class="font-heading text-sm uppercase tracking-wide text-white group-hover:text-orange-400 transition-colors">Email</p>
-              <p class="text-steel-400 text-sm">kernersvilletire@gmail.com</p>
+              <p class="text-steel-400 text-sm">services@choicetire-auto.com</p>
             </div>
           </a>
           <a href="https://maps.google.com/maps?q=Choice%20Tire%20%26%20Automotive%2C1080%20US%20NC-66%2CKernersville%2C%20NC" target="_blank" rel="noopener" class="flex items-start gap-4 group">
@@ -170,8 +170,9 @@
     <div class="reveal-right">
       <div class="bg-ink-850 border border-ink-border rounded-2xl p-8 sm:p-10">
         <h2 class="font-heading text-2xl mb-2">Send Us a Message</h2>
-        <p class="text-steel-400 text-sm mb-8">Fill this out and we'll open an email to the shop, ready to send — or just call or text if that's faster.</p>
+        <p class="text-steel-400 text-sm mb-8">Tell us what you need and it goes straight to our team — or just call or text if that's faster.</p>
         <form id="quote-form" class="space-y-5">
+          <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true" />
           <div>
             <label for="qf-name" class="block text-sm font-heading uppercase tracking-wide text-steel-300 mb-2">Name</label>
             <input type="text" id="qf-name" name="name" required class="w-full bg-ink-900 border border-ink-border rounded-lg px-4 py-3 text-white placeholder:text-steel-500 focus:outline-none focus:border-orange-500 transition-colors" placeholder="Your name" />
@@ -181,6 +182,10 @@
             <input type="tel" id="qf-phone" name="phone" required class="w-full bg-ink-900 border border-ink-border rounded-lg px-4 py-3 text-white placeholder:text-steel-500 focus:outline-none focus:border-orange-500 transition-colors" placeholder="(336) 000-0000" />
           </div>
           <div>
+            <label for="qf-email" class="block text-sm font-heading uppercase tracking-wide text-steel-300 mb-2">Email <span class="normal-case tracking-normal text-steel-500">(optional)</span></label>
+            <input type="email" id="qf-email" name="email" autocomplete="email" class="w-full bg-ink-900 border border-ink-border rounded-lg px-4 py-3 text-white placeholder:text-steel-500 focus:outline-none focus:border-orange-500 transition-colors" placeholder="you@example.com" />
+          </div>
+          <div>
             <label for="qf-vehicle" class="block text-sm font-heading uppercase tracking-wide text-steel-300 mb-2">Vehicle (Year / Make / Model)</label>
             <input type="text" id="qf-vehicle" name="vehicle" class="w-full bg-ink-900 border border-ink-border rounded-lg px-4 py-3 text-white placeholder:text-steel-500 focus:outline-none focus:border-orange-500 transition-colors" placeholder="e.g. 2019 Ford F-150" />
           </div>
@@ -188,11 +193,13 @@
             <label for="qf-message" class="block text-sm font-heading uppercase tracking-wide text-steel-300 mb-2">What do you need?</label>
             <textarea id="qf-message" name="message" rows="4" required class="w-full bg-ink-900 border border-ink-border rounded-lg px-4 py-3 text-white placeholder:text-steel-500 focus:outline-none focus:border-orange-500 transition-colors resize-none" placeholder="Tires, alignment, lift kit, brake noise..."></textarea>
           </div>
-          <button type="submit" class="btn btn-primary w-full text-base py-4">
-            Send Email
+          <p id="qf-status" role="status" aria-live="polite" class="hidden text-sm rounded-lg px-4 py-3"></p>
+          <button type="submit" id="qf-submit" class="btn btn-primary w-full text-base py-4 disabled:opacity-60 disabled:cursor-not-allowed">
+            <span id="qf-submit-label">Send Message</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
           </button>
           <p class="text-steel-500 text-xs text-center">Prefer to just call or text? <a href="tel:+13369929002" class="text-orange-400 hover:text-orange-300">(336) 992-9002</a></p>
+          <p class="text-steel-500 text-xs text-center">We only use this to answer your inquiry. See our <a href="privacy.html" class="text-orange-400 hover:text-orange-300">Privacy Policy</a>.</p>
         </form>
       </div>
     </div>

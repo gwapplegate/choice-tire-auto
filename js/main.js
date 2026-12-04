@@ -57,25 +57,73 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  /* ---------- Contact form -> pre-filled email ----------
-     No backend on this site, so the form assembles the message and
-     hands it to the visitor's email app addressed to the shop. */
+  /* ---------- Contact form -> delivered to the shop's inbox ----------
+     Posts from the browser to Web3Forms, which emails the inquiry to the
+     address the access key was created with. The key is public by design.
+     Until a real key is pasted in, falls back to opening the visitor's
+     email app so the form never silently fails. */
+  const WEB3FORMS_KEY = '77f77a47-ee11-4f13-96ab-4519bd18d79e';
   const quoteForm = document.getElementById('quote-form');
   if (quoteForm) {
-    quoteForm.addEventListener('submit', (e) => {
+    const status = document.getElementById('qf-status');
+    const submitBtn = document.getElementById('qf-submit');
+    const submitLabel = document.getElementById('qf-submit-label');
+
+    const showStatus = (ok, text) => {
+      status.textContent = text;
+      status.className = 'text-sm rounded-lg px-4 py-3 border ' + (ok
+        ? 'bg-green-500/10 border-green-500/30 text-green-300'
+        : 'bg-red-500/10 border-red-500/30 text-red-300');
+    };
+
+    quoteForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const name = quoteForm.querySelector('#qf-name')?.value.trim() || '';
-      const phone = quoteForm.querySelector('#qf-phone')?.value.trim() || '';
-      const vehicle = quoteForm.querySelector('#qf-vehicle')?.value.trim() || '';
-      const message = quoteForm.querySelector('#qf-message')?.value.trim() || '';
-
+      const val = (sel) => quoteForm.querySelector(sel)?.value.trim() || '';
+      const name = val('#qf-name');
+      const phone = val('#qf-phone');
+      const email = val('#qf-email');
+      const vehicle = val('#qf-vehicle');
+      const message = val('#qf-message');
       const subject = `Website inquiry from ${name || 'a customer'}`;
-      let body = `Name: ${name}\nPhone: ${phone}\n`;
-      if (vehicle) body += `Vehicle: ${vehicle}\n`;
-      body += `\n${message}`;
 
-      const mailUrl = `mailto:kernersvilletire@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      window.location.href = mailUrl;
+      if (WEB3FORMS_KEY.startsWith('YOUR_')) {
+        let body = `Name: ${name}\nPhone: ${phone}\n`;
+        if (email) body += `Email: ${email}\n`;
+        if (vehicle) body += `Vehicle: ${vehicle}\n`;
+        body += `\n${message}`;
+        window.location.href = `mailto:services@choicetire-auto.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        return;
+      }
+
+      if (quoteForm.querySelector('[name="botcheck"]')?.checked) return;
+
+      submitBtn.disabled = true;
+      submitLabel.textContent = 'Sending...';
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            access_key: WEB3FORMS_KEY,
+            subject,
+            from_name: 'Choice Tire Website',
+            name,
+            phone,
+            vehicle,
+            message,
+            ...(email ? { email } : {}),
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.success) throw new Error(data.message || data.body?.message || 'Request failed');
+        quoteForm.reset();
+        showStatus(true, "Thanks! Your message was sent. We'll get back to you soon.");
+      } catch (err) {
+        showStatus(false, "Sorry, that didn't go through. Please call or text us at (336) 992-9002.");
+      } finally {
+        submitBtn.disabled = false;
+        submitLabel.textContent = 'Send Message';
+      }
     });
   }
 
