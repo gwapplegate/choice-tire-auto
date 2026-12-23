@@ -287,3 +287,31 @@ h1, h2, h3, h4, .font-heading {
 .legal a { color: var(--orange-400); text-decoration: underline; text-underline-offset: 2px; }
 .legal a:hover { color: var(--orange-500); }
 .legal strong { color: #fff; font-weight: 600; }
+
+/* ---------- Holiday closing bubble ---------- */
+.holiday-bubble {
+  position: fixed; z-index: 60; right: 3rem; top: 0; bottom: 0; margin-block: auto;
+  height: fit-content; max-height: calc(100vh - 2rem);
+  display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center;
+  width: min(27rem, calc(100vw - 2rem));
+  padding: 2.5rem 2rem 2.25rem;
+  border: 3px solid #ffd54a; border-radius: 2rem;
+  background:
+    radial-gradient(circle, rgba(255,255,255,0.35) 2px, transparent 2.5px) 0 0 / 52px 52px,
+    radial-gradient(circle, rgba(255,255,255,0.22) 1.5px, transparent 2px) 26px 26px / 52px 52px,
+    linear-gradient(160deg, #a4161a, #5c030d);
+  color: #fff; box-shadow: 0 30px 70px rgba(0,0,0,0.65);
+  animation: holiday-pop 450ms cubic-bezier(.2,1.4,.4,1) both;
+}
+.holiday-bubble::before {
+  content: ''; position: absolute; left: 2rem; right: 2rem; top: -7px; height: 12px;
+  background: radial-gradient(circle, currentColor 6px, transparent 6.5px) 0 0 / 38px 12px;
+  color: #ffd54a;
+}
+.holiday-tree { width: 11rem; height: 13rem; flex: none; max-height: 30vh; filter: drop-shadow(0 0 18px rgba(255,213,74,0.35)); }
+.holiday-title { font-family: 'Oswald', sans-serif; text-transform: uppercase; font-size: 2.25rem; line-height: 1.15; font-weight: 700; color: #ffd54a; margin-bottom: 0.5rem; }
+.holiday-text { font-size: 1.25rem; line-height: 1.5; }
+.holiday-close { position: absolute; top: 0.75rem; right: 1rem; font-size: 2.25rem; line-height: 1; color: #fff; opacity: 0.85; padding: 0.25rem; }
+.holiday-close:hover { opacity: 1; }
+@keyframes holiday-pop { from { opacity: 0; transform: translateY(24px) scale(0.85); } to { opacity: 1; transform: none; } }
+@media (max-width: 640px) { .holiday-bubble { right: 1rem; left: 1rem; width: auto; } }

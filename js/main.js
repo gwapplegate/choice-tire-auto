@@ -206,3 +206,36 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, 2500);
 });
+
+/* ---------- Holiday closing bubble (removes itself after Christmas Day) ---------- */
+(() => {
+  const ENDS = Date.parse('2026-12-26T00:00:00-05:00');
+  if (Date.now() >= ENDS) return;
+  try { if (sessionStorage.getItem('holiday-2026-closed')) return; } catch (e) {}
+
+  const show = () => {
+    const bubble = document.createElement('aside');
+    bubble.className = 'holiday-bubble';
+    bubble.setAttribute('role', 'status');
+    bubble.innerHTML = `
+      <button type="button" class="holiday-close" aria-label="Close holiday notice">&times;</button>
+      <svg class="holiday-tree" viewBox="0 0 48 56" aria-hidden="true">
+        <path fill="#ffd54a" d="M24 1l2.2 4.6 5 .7-3.6 3.5.9 5L24 12.4l-4.5 2.4.9-5-3.6-3.5 5-.7z"/>
+        <path fill="#2e9e55" d="M24 10l12 15h-6l11 13h-8l10 11H5l10-11H7l11-13h-6z"/>
+        <rect x="20" y="49" width="8" height="6" fill="#7a4a24"/>
+        <circle cx="21" cy="26" r="2.4" fill="#e5383b"/><circle cx="29" cy="35" r="2.4" fill="#ffd54a"/><circle cx="17" cy="43" r="2.4" fill="#ffd54a"/><circle cx="31" cy="44" r="2.4" fill="#e5383b"/>
+      </svg>
+      <div>
+        <p class="holiday-title">Merry Christmas!</p>
+        <p class="holiday-text">We will be closed on <strong>Christmas Eve</strong> and <strong>Christmas Day</strong>.</p>
+      </div>`;
+    bubble.querySelector('.holiday-close').addEventListener('click', () => {
+      bubble.remove();
+      try { sessionStorage.setItem('holiday-2026-closed', '1'); } catch (e) {}
+    });
+    document.body.appendChild(bubble);
+  };
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show);
+  else show();
+})();
