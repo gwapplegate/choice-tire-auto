@@ -287,3 +287,26 @@ h1, h2, h3, h4, .font-heading {
 .legal a { color: var(--orange-400); text-decoration: underline; text-underline-offset: 2px; }
 .legal a:hover { color: var(--orange-500); }
 .legal strong { color: #fff; font-weight: 600; }
+
+/* ---------- Ask a Question drop-down ---------- */
+.ask-box {
+  position: fixed; z-index: 60; top: 5.5rem;
+  right: max(1rem, calc((100vw - 80rem) / 2 + 2.5rem));
+  width: min(22rem, calc(100vw - 2rem)); max-height: calc(100vh - 6.5rem); overflow-y: auto;
+  padding: 1.25rem; border-radius: 1rem;
+  background: var(--ink-850); border: 1px solid var(--ink-border); border-top: 3px solid var(--orange-500);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.65);
+}
+
+/* ---------- Scrolling brand logos ---------- */
+html, body { overflow-x: clip; }
+.brand-marquee { overflow: hidden; margin-inline: calc(50% - 50vw); }
+.brand-track { display: flex; width: max-content; animation: brand-scroll 80s linear infinite; }
+.brand-track img { height: 2.5rem; width: auto; max-width: none; flex: none; padding-right: 3.5rem; box-sizing: content-box; }
+@media (min-width: 640px) { .brand-track img { height: 3.5rem; } }
+@keyframes brand-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .brand-track { width: 100%; animation: none; }
+  .brand-track img { width: 100%; height: auto !important; max-width: 100%; padding: 0 1rem; box-sizing: border-box; }
+  .brand-track img + img { display: none; }
+}

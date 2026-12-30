@@ -49,7 +49,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h.75a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106a2.25 2.25 0 00-2.294.617l-.497.497a.75.75 0 01-.966.083 12.735 12.735 0 01-6.13-6.13.75.75 0 01.084-.966l.497-.497a2.25 2.25 0 00.617-2.294L6.213 3.102a1.125 1.125 0 00-1.091-.852H3.75A1.5 1.5 0 002.25 3.75v3z"/></svg>
         (336) 992-9002
       </a>
-      <a href="contact.html" class="btn btn-primary">Schedule Service</a>
+      <button type="button" class="btn btn-primary" data-ask-toggle aria-expanded="false">Ask a Question</button>
     </div>
 
     <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" class="lg:hidden p-2 -mr-2 text-white">
@@ -67,7 +67,8 @@
       <a href="contact.html">Contact</a>
       <div class="flex flex-col gap-3 pt-2">
         <a href="tel:+13369929002" class="btn btn-dark w-full">Call (336) 992-9002</a>
-        <a href="sms:+13369929002" class="btn btn-primary w-full">Text Us</a>
+        <a href="sms:+13369929002" class="btn btn-dark w-full">Text Us</a>
+        <button type="button" class="btn btn-primary w-full" data-ask-toggle aria-expanded="false">Ask a Question</button>
       </div>
     </div>
   </div>
@@ -85,10 +86,10 @@
   <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 pb-16 pt-36 w-full">
     <p class="reveal eyebrow mb-5">Kernersville, NC &middot; Family Owned &amp; Local</p>
     <h1 class="reveal text-white text-5xl sm:text-6xl lg:text-7xl font-semibold leading-[0.98] text-balance max-w-3xl">
-      Tires, Alignments &amp; <span class="text-orange-500">Lift Kits</span> — Done The Choice Way
+      Kernersville's <span class="text-orange-500">Choice</span> for Tires, Lifts &amp; Alignments
     </h1>
     <p class="reveal text-steel-300 text-lg sm:text-xl max-w-xl mt-6 leading-relaxed">
-      A full-service tire shop and auto repair center serving Kernersville, Winston-Salem, Greensboro and the surrounding Triad — plus off-road builds, brakes and alignments done right the first time.
+      A full-service tire shop and auto repair center serving Kernersville, Winston-Salem, Greensboro and the surrounding Triad, with off-road builds, brakes and alignments done right the first time.
     </p>
     <div class="reveal flex flex-col sm:flex-row gap-4 mt-9">
       <a href="tel:+13369929002" class="btn btn-primary text-base px-8 py-4">
@@ -114,6 +115,14 @@
 </section>
 
 <div class="hazard-strip"></div>
+
+<!-- ============ NOT MOVING NOTICE ============ -->
+<section class="bg-orange-500 text-ink-950">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-center md:text-left">
+    <p class="text-base sm:text-lg"><strong class="font-heading uppercase tracking-wide">We're not moving!</strong> Choice Tire stays right here on NC&#8209;66. Choice Auto Service is a new, separate auto shop.</p>
+    <a href="#sister-shops" class="shrink-0 font-heading uppercase tracking-wide text-sm underline underline-offset-4">Meet our sister shops</a>
+  </div>
+</section>
 
 <!-- ============ READY TO ROLL PRICING ============ -->
 <section class="bg-ink-900 border-b border-ink-border">
@@ -276,79 +285,66 @@
   </div>
 </section>
 
-<!-- ============ BRANDS ============ -->
-<section class="bg-ink-950 py-20 sm:py-28 border-t border-ink-border">
+<!-- ============ SISTER SHOPS ============ -->
+<section id="sister-shops" class="bg-ink-900 py-20 sm:py-24 border-t border-ink-border scroll-mt-20">
   <div class="max-w-7xl mx-auto px-6 lg:px-10">
-    <div class="reveal text-center max-w-2xl mx-auto mb-14">
-      <p class="eyebrow mb-3">What We Carry</p>
-      <h2 class="text-3xl sm:text-4xl font-semibold text-balance">Trusted Tire, Wheel &amp; Lift Brands</h2>
-      <p class="text-steel-400 mt-4">A wide selection from the names you already trust — call or text and we'll confirm exact fitment and pricing.</p>
-    </div>
-
-    <div class="reveal bg-ink-850 border border-ink-border rounded-2xl overflow-hidden mb-14 relative h-32 sm:h-44 md:h-52">
-      <img src="images/brands.png" alt="Michelin, BFGoodrich, Uniroyal, Cooper Tires, Falken, Kumho, Yokohama and Kenda brand logos" class="absolute inset-0 w-full h-full object-cover object-[58%_50%]" onerror="this.parentElement.style.display='none'" />
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-10" data-stagger>
-      <div class="reveal">
-        <h3 class="font-heading text-orange-500 text-sm uppercase tracking-wide mb-4 flex items-center gap-2">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="w-4 h-4"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.25"/></svg>
-          Tire Brands
-        </h3>
-        <div class="flex flex-wrap gap-2">
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Michelin</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Cooper</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Kenda</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Toyo</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Nitto</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Falken</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Yokohama</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Bridgestone</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Firestone</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Goodyear</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Hankook</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Kelly</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Sailun</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Atlas</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">+ many more</span>
-        </div>
+    <p class="eyebrow mb-4" style="font-size:1.1rem">The Choice Family</p>
+    <h2 class="text-4xl sm:text-6xl font-semibold mb-5 text-balance">Our Sister Shops</h2>
+    <p class="text-steel-300 text-xl sm:text-2xl max-w-4xl mb-12 leading-relaxed">Choice Tire &amp; Automotive is <strong class="text-orange-500">not relocating</strong>. You'll still find us at 1080 US NC&#8209;66 for tires, alignments and lift kits. These are separate Choice businesses.</p>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-ink-850 border border-ink-border rounded-2xl p-8 sm:p-10 flex flex-col">
+        <div class="h-36 flex items-center justify-center mb-6"><img src="images/sister-auto-light.svg" alt="Choice Auto Service logo" class="max-h-full max-w-full object-contain" /></div>
+        <h3 class="font-heading text-2xl mb-3">Choice Auto Service</h3>
+        <p class="text-steel-300 leading-relaxed mb-5">Our new, separate auto service shop on South Main Street.</p>
+        <ul class="space-y-2 text-sm text-steel-300 mb-8">
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500 mt-2 shrink-0"></span><span><span data-opens="2027-01-04T08:00:00-05:00" data-open-text="Now open">Opening Monday, January 4</span></span></li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500 mt-2 shrink-0"></span><span>208 South Main Street, Kernersville, NC 27284</span></li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500 mt-2 shrink-0"></span><span><a href="tel:+13365293039" class="hover:text-orange-400">(336) 529-3039</a></span></li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500 mt-2 shrink-0"></span><span>Monday to Friday, 8 am to 5 pm</span></li>
+        </ul>
+        <a href="https://choiceautoservicenc.com/" target="_blank" rel="noopener" class="btn btn-outline self-start mt-auto">Visit Choice Auto Service</a>
       </div>
-
-      <div class="reveal">
-        <h3 class="font-heading text-orange-500 text-sm uppercase tracking-wide mb-4 flex items-center gap-2">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="w-4 h-4"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 3v18M3 12h18"/></svg>
-          Wheel Brands
-        </h3>
-        <div class="flex flex-wrap gap-2">
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Fuel</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Arena</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Method</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">American Racing</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">ION</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">KG1</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Hostile</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Artem</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">+ many more</span>
-        </div>
+      <div class="bg-ink-850 border border-ink-border rounded-2xl p-8 sm:p-10 flex flex-col">
+        <div class="h-36 flex items-center justify-center mb-6"><img src="images/sister-preowned.webp" alt="Choice Pre-Owned Quality Trucks logo" class="max-h-full max-w-full object-contain" /></div>
+        <h3 class="font-heading text-2xl mb-3">Choice Pre Owned Auto</h3>
+        <p class="text-steel-300 leading-relaxed mb-5">Our sister dealership for quality used trucks, SUVs and cars, with lots of pickups on the lot. Trade-ins welcome and financing available.</p>
+        <ul class="space-y-2 text-sm text-steel-300 mb-8">
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500 mt-2 shrink-0"></span><span>208 South Main Street, Kernersville, NC 27284</span></li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500 mt-2 shrink-0"></span><span><a href="tel:+13364902401" class="hover:text-orange-400">(336) 490-2401</a></span></li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500 mt-2 shrink-0"></span><span>Monday to Friday, 9 am to 6 pm</span></li>
+          <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 rounded-full bg-orange-500 mt-2 shrink-0"></span><span>Saturday, 9 am to 2 pm</span></li>
+        </ul>
+        <a href="https://www.choicepreowned.com/" target="_blank" rel="noopener" class="btn btn-outline self-start mt-auto">See Cars For Sale</a>
       </div>
-
-      <div class="reveal">
-        <h3 class="font-heading text-orange-500 text-sm uppercase tracking-wide mb-4 flex items-center gap-2">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="w-4 h-4"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 21h7.5M12 3v9m0 0l3.75-3.75M12 12L8.25 8.25"/></svg>
-          Lift Kit Brands
-        </h3>
-        <div class="flex flex-wrap gap-2">
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">ReadyLift</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Rough Country</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Carli</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Fox</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">ICON</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Bilstein</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Wicked</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">McGaughy's</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Kryptonite</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">Synergy</span>
-          <span class="brand-chip border border-ink-border rounded-md px-3 py-1.5 text-sm text-steel-300">+ many more</span>
+    </div>
+    <!-- shop map -->
+    <div class="mt-12">
+      <h3 class="font-heading text-2xl sm:text-3xl mb-5 max-w-5xl mx-auto">Where to Find Us</h3>
+      <a href="images/choice-map.svg?v=5" target="_blank" rel="noopener" class="block rounded-2xl overflow-hidden border border-ink-border max-w-5xl mx-auto" title="Open larger map">
+        <img src="images/choice-map.svg?v=5" width="1240" height="950" loading="lazy" class="w-full h-auto" alt="Map: Choice Auto Service and Choice Pre Owned are at 208 South Main Street near downtown Kernersville. Choice Tire and Automotive is at 1080 US NC-66, south of US 421." />
+      </a>
+      <div class="grid lg:grid-cols-2 gap-4 mt-4 max-w-5xl mx-auto">
+        <div class="bg-ink-850 border border-ink-border rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+          <div class="flex items-start gap-3 flex-1">
+            <span class="w-3.5 h-3.5 rounded-full mt-1.5 shrink-0" style="background:#f2600c"></span>
+            <div>
+              <h4 class="font-heading text-lg">Choice Tire &amp; Automotive</h4>
+              <p class="text-steel-300 text-sm">Tires, wheels, lift kits, alignments &amp; more</p>
+              <p class="text-steel-400 text-sm">1080 US NC&#8209;66</p>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1080+US+NC-66,+Kernersville,+NC+27284" target="_blank" rel="noopener" class="btn btn-outline self-start sm:self-auto">Directions</a>
+        </div>
+        <div class="bg-ink-850 border border-ink-border rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center gap-4">
+          <div class="flex items-start gap-3 flex-1">
+            <span class="w-3.5 h-3.5 rounded-full mt-1.5 shrink-0" style="background:#2f6bff"></span>
+            <div>
+              <h4 class="font-heading text-lg">Choice Auto Service &amp; Pre Owned</h4>
+              <p class="text-steel-300 text-sm">Cars, trucks, SUVs &amp; general auto service</p>
+              <p class="text-steel-400 text-sm">208 South Main Street</p>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=208+South+Main+Street,+Kernersville,+NC+27284" target="_blank" rel="noopener" class="btn btn-outline self-start sm:self-auto">Directions</a>
         </div>
       </div>
     </div>
@@ -360,7 +356,7 @@
   <div class="max-w-5xl mx-auto px-6 lg:px-10 text-center">
     <p class="reveal eyebrow mb-4">Ready When You Are</p>
     <h2 class="reveal text-3xl sm:text-4xl lg:text-5xl font-semibold mb-6 text-balance">Need Tires, an Alignment, or a Lift Kit?</h2>
-    <p class="reveal text-steel-300 max-w-xl mx-auto mb-10">Call or text us directly — we'll get you scheduled, or drop your keys in our after-hours box beside the glass door on the right side of the building.</p>
+    <p class="reveal text-steel-300 max-w-xl mx-auto mb-10">Call or text us directly — we'll take care of you, or drop your keys in our after-hours box beside the glass door on the right side of the building.</p>
     <div class="reveal flex flex-col sm:flex-row gap-4 justify-center">
       <a href="tel:+13369929002" class="btn btn-primary text-base px-8 py-4">Call or Text (336) 992-9002</a>
       <a href="https://search.google.com/local/writereview?placeid=ChIJ8fqh45oHU4gRDVv_VsTO6rM" target="_blank" rel="noopener" class="btn btn-outline text-base px-8 py-4">Leave Us a Google Review</a>

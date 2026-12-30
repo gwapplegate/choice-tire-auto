@@ -127,6 +127,94 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* ---------- "Ask a Question" drop-down box ---------- */
+  const askToggles = document.querySelectorAll('[data-ask-toggle]');
+  if (askToggles.length) {
+    const box = document.createElement('div');
+    box.className = 'ask-box';
+    box.hidden = true;
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-labelledby', 'ask-title');
+    const field = 'w-full bg-ink-900 border border-ink-border rounded-lg px-3 py-2.5 text-sm text-white placeholder:text-steel-500 focus:outline-none focus:border-orange-500';
+    box.innerHTML = `
+      <div class="flex items-center justify-between mb-1">
+        <h2 id="ask-title" class="font-heading text-lg">Ask a Question</h2>
+        <button type="button" class="ask-close text-2xl leading-none text-steel-300 hover:text-white px-1" aria-label="Close">&times;</button>
+      </div>
+      <p class="text-steel-400 text-xs mb-4">Drop us a note and we'll get back to you.</p>
+      <form class="space-y-3">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+        <input name="name" required autocomplete="name" aria-label="Your name" placeholder="Your name" class="${field}">
+        <input name="contact" required aria-label="Phone or email" placeholder="Phone or email" class="${field}">
+        <textarea name="message" required rows="3" aria-label="Your question" placeholder="Your question" class="${field} resize-none"></textarea>
+        <p class="ask-status text-sm" role="status" aria-live="polite"></p>
+        <button type="submit" class="btn btn-primary w-full disabled:opacity-60">Send</button>
+      </form>
+      <p class="text-steel-500 text-[11px] text-center mt-3"><a href="privacy.html" class="hover:text-orange-400">Privacy Policy</a></p>`;
+    document.body.appendChild(box);
+
+    const form = box.querySelector('form');
+    const note = box.querySelector('.ask-status');
+    const send = form.querySelector('[type="submit"]');
+    const setOpen = (open) => {
+      box.hidden = !open;
+      askToggles.forEach((t) => t.setAttribute('aria-expanded', String(open)));
+      if (open) { note.textContent = ''; form.querySelector('[name="name"]').focus(); }
+    };
+    askToggles.forEach((t) => t.addEventListener('click', () => {
+      const open = box.hidden;
+      if (mobileMenu?.classList.contains('open')) menuBtn.click();
+      setOpen(open);
+    }));
+    box.querySelector('.ask-close').addEventListener('click', () => setOpen(false));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) setOpen(false); });
+    document.addEventListener('click', (e) => {
+      if (!box.hidden && !box.contains(e.target) && !e.target.closest('[data-ask-toggle]')) setOpen(false);
+    });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (form.elements.botcheck.checked) return;
+      const name = form.elements.name.value.trim();
+      const contact = form.elements.contact.value.trim();
+      const message = form.elements.message.value.trim();
+      send.disabled = true;
+      send.textContent = 'Sending...';
+      note.textContent = '';
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            access_key: WEB3FORMS_KEY,
+            subject: `Website question from ${name}`,
+            from_name: 'Choice Tire Website',
+            name,
+            phone_or_email: contact,
+            message,
+            ...(/^\S+@\S+\.\S+$/.test(contact) ? { email: contact } : {}),
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.success) throw new Error('Request failed');
+        form.reset();
+        note.className = 'ask-status text-sm text-green-300';
+        note.textContent = "Sent! We'll get back to you soon.";
+      } catch (err) {
+        note.className = 'ask-status text-sm text-red-300';
+        note.textContent = "That didn't go through. Call or text (336) 992-9002.";
+      } finally {
+        send.disabled = false;
+        send.textContent = 'Send';
+      }
+    });
+  }
+
+  /* ---------- Swap "Opening ..." once the opening time has passed ---------- */
+  document.querySelectorAll('[data-opens]').forEach((el) => {
+    if (Date.now() >= Date.parse(el.dataset.opens)) el.textContent = el.dataset.openText;
+  });
+
   /* ---------- Scroll reveal animations ---------- */
   if (window.gsap && window.ScrollTrigger) {
     gsap.registerPlugin(ScrollTrigger);
